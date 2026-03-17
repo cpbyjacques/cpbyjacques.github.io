@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cpbyjacques</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: monospace;
+      background: black;
+      color: #00ff88;
+      text-align: center;
+    }
+
+    header {
+      padding: 20px;
+      font-size: 2.5rem;
+      background: #050505;
+      letter-spacing: 4px;
+      border-bottom: 1px solid #00ff88;
+    }
+
+    .bio {
+      padding: 20px;
+      max-width: 700px;
+      margin: auto;
+      text-align: left;
+      border-bottom: 1px dashed #00ff88;
+    }
+
+    .bio h2 {
+      text-align: center;
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .video-card {
+      background: rgba(0,255,136,0.05);
+      border: 1px solid #00ff88;
+      border-radius: 10px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .video-card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 10px #00ff88;
+    }
+
+    .thumbnail {
+      background: #010101;
+      height: 120px;
+      border-radius: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      border: 1px solid #00ff88;
+    }
+
+    .title {
+      margin-top: 10px;
+      font-size: 0.9rem;
+    }
+
+    .fake-button {
+      margin-top: 10px;
+      padding: 6px 10px;
+      border: 1px solid #00ff88;
+      border-radius: 5px;
+      background: black;
+      color: #00ff88;
+      cursor: pointer;
+    }
+
+    .fake-button:hover {
+      background: #001a11;
+    }
+
+    footer {
+      margin-top: 30px;
+      padding: 15px;
+      font-size: 0.8rem;
+      background: #050505;
+      border-top: 1px solid #00ff88;
+    }
+  </style>
+</head>
+<body>
+
+<header>cpbyjacques</header>
+
+<div class="bio">
+  <h2>Steckbrief: Jacques</h2>
+  <p><strong>Name:</strong> jacques (aka: cpbyjacques)</p>
+  <p><strong>Herkunft:</strong> Luxemburg</p>
+  <p><strong>Bekannt für:</strong> Weitreichende Videographie in der CP Industrie</p>
+  <p><strong>Passion: Web-Video Produktion, Pizzapartys</strong> </p>
+  <p><strong>Lieblingsinsel:</strong> Little Saint James</p>
+</div>
+
+<div class="video-grid">
+
+  <div class="video-card">
+    <div class="thumbnail">[DATEI]</div>
+    <div class="title">video_001.mp4</div>
+    <button class="fake-button" onclick="playVideo()">öffnen</button>
+  </div>
+
+  <div class="video-card">
+    <div class="thumbnail">[DATEI]</div>
+    <div class="title">video_002.mp4</div>
+    <button class="fake-button" onclick="playVideo()">öffnen</button>
+  </div>
+
+  <div class="video-card">
+    <div class="thumbnail">[DATEI]</div>
+    <div class="title">video_003.mp4</div>
+    <button class="fake-button" onclick="playVideo()">öffnen</button>
+  </div>
+
+  <div class="video-card">
+    <div class="thumbnail">[DATEI]</div>
+    <div class="title">video_004.mp4</div>
+    <button class="fake-button" onclick="playVideo()">öffnen</button>
+  </div>
+
+</div>
+
+<footer>
+  zugriff_protokoll.log | verbindung instabil | keine garantie
+</footer>
+
+<script>
+  function playVideo() {
+    alert("fehler: inhalt nicht verfügbar");
+  }
+</script>
+
+</body>
+</html>
